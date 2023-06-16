@@ -1,1 +1,4 @@
-Welcome to the audio-webui wiki!
+# Welcome to the audio webui wiki!
+
+## Pages:
+[Features](../features)
