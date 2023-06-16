@@ -1,6 +1,7 @@
 ## 📚 info wiki pages 📚
-* ❗ [Common issues](common_issues)
+* 💻 [Launch flags](launch-flags)
+* ❗ [Common issues](common-issues)
 * 🐶 Bark
-  * ❓ [How Bark works](how_bark_works)
+  * ❓ [How Bark works](how-bark-works)
 * 😎 RVC
   * 🏃‍ [Rvc Training](training)
