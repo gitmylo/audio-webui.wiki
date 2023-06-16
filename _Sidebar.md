@@ -1,2 +1,4 @@
 * [Home](../wiki)
-* [Features](../features)
+* [Features](features)
+* [Info](info)
+  * [Common issues](common-issues)
