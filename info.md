@@ -4,4 +4,4 @@
 * 🐶 Bark
   * ❓ [How Bark works](how-bark-works)
 * 😎 RVC
-  * 🏃‍ [Rvc Training](training)
+  * 🏃‍ [Rvc Training](rvc-training)
